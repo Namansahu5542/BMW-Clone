@@ -6,7 +6,7 @@ export const Block6 = () => {
            - grid-cols-1: Stacks image and text on phone.
            - md:grid-cols-[.6fr_.4fr]: Returns to side-by-side on tablets/laptops.
         */
-        <div className='min-h-[400px] md:h-[600px] w-full grid grid-cols-1 md:grid-cols-[.6fr_.4fr] bg-white gap-4 md:gap-2 px-6 py-10 md:p-0'>
+        <div className='min-h-100 md:h-150 w-full grid grid-cols-1 md:grid-cols-[.6fr_.4fr] bg-white gap-4 md:gap-2 px-6 py-10 md:p-0'>
             
             {/* Image Container */}
             <div className='flex justify-center items-center'>

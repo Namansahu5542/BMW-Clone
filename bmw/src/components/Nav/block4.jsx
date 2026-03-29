@@ -3,7 +3,7 @@ import React from 'react'
 export const Block4 = () => {
   return (
     /* Changed h-130 to h-[500px] or h-[70vh] for better mobile scaling */
-    <div className='h-[500px] md:h-[600px] w-full'>
+    <div className='h-125 md:h-150 w-full'>
       {/* 1. Removed the fixed '20rem' inset shadow (it blocks the whole screen on mobile).
           2. Added a mobile-friendly gradient overlay.
       */}
@@ -11,7 +11,7 @@ export const Block4 = () => {
         bg-[url(https://bmw.scene7.com/is/image/BMW/GKL_Web_Banner_3000_3000_new:3to1?fmt=webp&wid=2560&hei=853)]'>
         
         {/* Modern Overlay: Darker on mobile, fades to the right on desktop */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent md:bg-gradient-to-r md:from-black/70 md:to-transparent"></div>
+        <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent md:bg-linear-to-r md:from-black/70 md:to-transparent"></div>
 
         {/* Content Container */}
         <div className='relative z-10 w-full px-6 pb-12 md:pl-20 md:pb-20'>

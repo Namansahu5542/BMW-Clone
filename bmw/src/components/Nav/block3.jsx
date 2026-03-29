@@ -21,7 +21,7 @@ export const Get = () => {
             {/* VIDEO: Changed aspect-16/7 to aspect-video on mobile for better visibility */}
             <video
                 ref={videoRef}
-                className="w-full h-full object-cover aspect-video md:aspect-[16/7] shadow-lg bg-gray-900"
+                className="w-full h-full object-cover aspect-video md:aspect-16/7 shadow-lg bg-gray-900"
                 loop
                 autoPlay
                 muted
@@ -29,7 +29,7 @@ export const Get = () => {
             />
 
             {/* OVERLAY: Changed ml-15 to responsive px and adjusted alignment */}
-            <div className='absolute inset-0 z-10 flex items-end pb-10 md:pb-20 px-6 md:px-16 text-white bg-gradient-to-t from-black/60 to-transparent'>
+            <div className='absolute inset-0 z-10 flex items-end pb-10 md:pb-20 px-6 md:px-16 text-white bg-linear-to-t from-black/60 to-transparent'>
                 <div className="max-w-4xl"> 
                     <p className='text-sm md:text-2xl font-thin tracking-wider leading-none uppercase'>
                         The New

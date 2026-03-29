@@ -27,7 +27,7 @@ export const Block2 = () => {
 
 const Card = ({ img1, text1, text2 }) => {
     return (
-        <div className='flex flex-col items-center text-center max-w-[280px]'>
+        <div className='flex flex-col items-center text-center max-w-70'>
             <figure className='h-20 w-20 md:h-25 md:w-25'>
                 <img src={img1} alt="icon" className="w-full grayscale brightness-50" />
             </figure>

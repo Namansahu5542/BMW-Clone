@@ -3,12 +3,12 @@ import React from 'react'
 export const Block5 = () => {
     return (
         /* Changed h-130 to responsive height */
-        <div className='h-[500px] md:h-[600px] w-full'>
+        <div className='h-125 md:h-150 w-full'>
             <div className='relative flex items-end h-full w-full bg-cover bg-center 
                 bg-[url(https://bmw.scene7.com/is/image/BMW/3000x3000_1-1:3to1?fmt=webp&wid=2560&hei=853)]'>
                 
                 {/* 1. Mobile-friendly Gradient Overlay (replaces the 20rem inset shadow) */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent md:bg-gradient-to-r md:from-black/70 md:to-transparent"></div>
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent md:bg-linear-to-r md:from-black/70 md:to-transparent"></div>
 
                 {/* 2. Content Container: Centered on mobile, Left-aligned on desktop */}
                 <div className='relative z-10 w-full px-6 pb-10 md:pl-20 md:pb-20'>
